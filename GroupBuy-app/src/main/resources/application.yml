@@ -1,0 +1,5 @@
+spring:
+  config:
+    name: GroupBuy-app
+  profiles:
+    active: dev
