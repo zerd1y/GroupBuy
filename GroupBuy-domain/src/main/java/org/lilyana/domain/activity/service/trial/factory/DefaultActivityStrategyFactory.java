@@ -6,6 +6,8 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 import org.lilyana.domain.activity.model.entity.MarketProductEntity;
 import org.lilyana.domain.activity.model.entity.TrialBalanceEntity;
+import org.lilyana.domain.activity.model.valobj.GroupBuyActivityDiscountVO;
+import org.lilyana.domain.activity.model.valobj.SkuVO;
 import org.lilyana.domain.activity.service.trial.node.MarketNode;
 import org.lilyana.domain.activity.service.trial.node.RootNode;
 import org.lilyana.types.design.framework.tree.StrategyHandler;
@@ -29,6 +31,7 @@ public class DefaultActivityStrategyFactory {
     @AllArgsConstructor
     @NoArgsConstructor
     public static class DynamicContext {
-
+        private GroupBuyActivityDiscountVO groupBuyActivityDiscountVO;
+        private SkuVO skuVO;
     }
 }
